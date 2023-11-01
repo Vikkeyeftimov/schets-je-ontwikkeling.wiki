@@ -25,4 +25,4 @@ Waar liggen kansen, waar heb je zin in?: Ik heb zin in om beter te worden in cod
 Mijn 3 schetsen 
 ![d9eded8c-bdf9-4bf8-9cc8-0f45c0b7cd75](https://github.com/Vikkeyeftimov/schets-je-ontwikkeling/assets/144008940/ff14fa0c-0808-4e0e-8d67-02e09ff76e13)
 
-![image](https://github.com/Vikkeyeftimov/schets-je-ontwikkeling/assets/144008940/327aed72-8978-4c4c-b4ad-67a34670a0cf)
+![b12cdcdf-c86c-4c97-9d1f-f6c275352149](https://github.com/Vikkeyeftimov/schets-je-ontwikkeling/assets/144008940/56fb2132-9eee-4ebb-a921-9ce6f367cd62)
