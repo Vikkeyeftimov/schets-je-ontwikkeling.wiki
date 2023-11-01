@@ -19,3 +19,10 @@ Voor welke indicatoren heb je minder goede bewijslast? Bij mijn indicatoren had 
 Wat zijn mogelijke obstakels (onderwerpen die je lastig lijken, je drukke bijbaan?): Mijn eigen motivatie is me obstakel.
 
 Waar liggen kansen, waar heb je zin in?: Ik heb zin in om beter te worden in coderen dat ik later zonder moeite me eigen website te maken. 
+
+
+
+Mijn 3 schetsen 
+![d9eded8c-bdf9-4bf8-9cc8-0f45c0b7cd75](https://github.com/Vikkeyeftimov/schets-je-ontwikkeling/assets/144008940/ff14fa0c-0808-4e0e-8d67-02e09ff76e13)
+
+![image](https://github.com/Vikkeyeftimov/schets-je-ontwikkeling/assets/144008940/327aed72-8978-4c4c-b4ad-67a34670a0cf)
